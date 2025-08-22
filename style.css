@@ -365,3 +365,22 @@ border-color: #ffffff;
     margin-left: 170px !important;
     margin-right: 170px !important;
 }
+
+
+#bisa-hover{
+    font-size: 14px;
+    font-weight: 500;
+    color: #7e7c7c;
+    margin-bottom: 10px;
+}
+#bisa-hover:hover{
+    font-size: 14px;
+    margin-bottom: 10px;
+     font-weight: 500;
+     color: #00aa5b;
+     cursor: pointer;
+}
+
+.anjay{
+    margin-bottom: 10px;
+}
